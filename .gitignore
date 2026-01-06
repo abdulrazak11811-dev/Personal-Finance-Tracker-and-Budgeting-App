@@ -1,0 +1,7 @@
+React ignore:
+/node_modules/
+build/
+
+Spring Boot ignore:
+target/
+*.log
